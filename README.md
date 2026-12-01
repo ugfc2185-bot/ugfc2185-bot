@@ -1,4 +1,4 @@
-### Hi, I'm Mohit 👋
+### Hi, I'm Mohit Sharma 👋
 
 I build software for **finance and audit**: tools that bankers, auditors and traders actually use.
 I work with stock audits, GST and trading every day, so I build software for problems I've dealt with myself.
@@ -26,4 +26,4 @@ I work with stock audits, GST and trading every day, so I build software for pro
 
 ### 📫 Contact
 
-[Email](mailto:ugfc2185@gmail.com) · LinkedIn: _add your link here_
+[Email](mailto:ugfc2185@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mohit-sharma-761458342/)
