@@ -14,7 +14,7 @@ I work with stock audits, GST and trading every day, so I build software for pro
 | Project | What it is | Stack |
 |---|---|---|
 | **[TradeGuster](https://github.com/ugfc2185-bot/tradeguster)** · [live demo](https://tradeguster.onrender.com) | Multi-tenant, white-label crypto trading platform for prop firms. Live Binance prices, order types, and a server-side risk engine that checks every account every 15 s and fails breaches automatically. | Next.js, TypeScript, PostgreSQL, WebSockets |
-| **[StockLens](https://github.com/ugfc2185-bot/stocklens)** | Bank stock audit app for CA firms. Records physical stock, ages book debts, computes **drawing power** against the sanctioned limit, raises red flags, and outputs SBI / PNB / BoB format reports and live-formula Excel. | Next.js, React, SQL, PWA |
+| **[StockLens](https://github.com/ugfc2185-bot/stocklens)** · [live app](https://stocklens-psi-nine.vercel.app) | Bank stock audit app for CA firms. Records physical stock, ages book debts, computes **drawing power** against the sanctioned limit, raises red flags, and outputs SBI / PNB / BoB format reports and live-formula Excel. | Next.js, React, PostgreSQL, PWA |
 | **[Quant Trading Strategy](https://github.com/ugfc2185-bot/quant-trading-strategy)** | SMA 50/200 crossover backtest on NSE stocks vs buy-and-hold, with Sharpe ratio, plus a Monte Carlo portfolio optimiser (1,000 random portfolios, max-Sharpe pick). | Python, pandas, NumPy, yfinance |
 | **[SmartScrap](https://github.com/ugfc2185-bot/smart-scrap)** | Scrap pickup and recycling rewards app with three roles: users, collectors and admin. Designed a 10-table relational schema. | Next.js, React, MySQL schema |
 
